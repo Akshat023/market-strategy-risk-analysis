@@ -1,4 +1,5 @@
 # 📊 Market Strategy & Risk Analysis System
+📌 Portfolio project focused on quantitative trading, regime detection, and institutional risk management.
 
 > **Quantitative trading framework for regime-adaptive strategy deployment with comprehensive risk analysis**
 

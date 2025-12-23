@@ -1,0 +1,28 @@
+data:
+  tickers: ['SPY', 'GLD']
+  start_date: '2015-01-01'
+  end_date: '2024-12-31'
+  
+strategies:
+  ma_crossover:
+    fast_period: 50
+    slow_period: 200
+  
+  mean_reversion:
+    lookback_period: 20
+    entry_z_score: 2.0
+    exit_z_score: 0.5
+
+risk_management:
+  initial_capital: 100000
+  risk_per_trade: 0.02
+  stop_loss_pct: 0.05
+  max_drawdown: 0.15
+
+regime_detection:
+  adx_period: 14
+  adx_threshold: 25
+
+backtesting:
+  transaction_cost: 0.001
+  slippage: 0.0005
